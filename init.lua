@@ -3,3 +3,4 @@ require("config.lazy")
 
 -- for a per-project .nvim.lua, eg to choose the JDK
 vim.o.exrc = true
+
