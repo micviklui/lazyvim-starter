@@ -1,0 +1,20 @@
+{
+  "clangd": "23.1.0",
+  "cmakelang": "0.6.13",
+  "cmakelint": "1.4.3",
+  "codelldb": "v1.12.3",
+  "jdtls": "v1.60.0",
+  "json-lsp": "4.10.0",
+  "lua-language-server": "3.19.1",
+  "markdown-toc": "1.2.0",
+  "markdownlint-cli2": "0.23.2",
+  "marksman": "2026-02-08",
+  "neocmakelsp": "v0.11.1",
+  "pyright": "1.1.414",
+  "ruff": "0.16.8",
+  "rust-analyzer": "2026-09-14",
+  "shfmt": "v3.14.1",
+  "stylua": "v2.5.2",
+  "taplo": "0.10.0",
+  "yaml-language-server": "1.24.0"
+}
